@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "608949531314",
+    "project_id": "elite-estate-9ceac",
+    "storage_bucket": "elite-estate-9ceac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608949531314:android:2bfa21981ee67c82618fab",
+        "android_client_info": {
+          "package_name": "com.example.uni_pro_real_estate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAjkz-BflpSdhDf8LFhufV5FvgVN-ipxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
